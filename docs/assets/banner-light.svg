@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Tech &amp; Cyber Daily">
+  <defs>
+    <clipPath id="clip-td-light">
+      <rect x="0.5" y="0.5" width="1279" height="319" rx="14"/>
+    </clipPath>
+    <pattern id="grid-td-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0d1117" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-td-light" cx="78%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.09"/>
+      <stop offset="65%" stop-color="#0891b2" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentbar-td-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="55%" stop-color="#0891b2"/>
+      <stop offset="100%" stop-color="#0891b2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#clip-td-light)">
+    <rect width="1280" height="320" fill="#ffffff"/>
+    <rect width="1280" height="320" fill="url(#grid-td-light)"/>
+    <rect width="1280" height="320" fill="url(#glow-td-light)"/>
+    <!-- Top accent line -->
+    <rect x="0" y="0" width="1280" height="3" fill="url(#accentbar-td-light)"/>
+    <!-- Left subtle vertical index rule -->
+    <line x1="28" y1="32" x2="28" y2="288" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="26" y="42" width="4" height="24" rx="2" fill="#059669"/>
+
+    <!-- Subtle right technical divider -->
+    <line x1="726" y1="28" x2="726" y2="292" stroke="#d0d7de" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Eyebrow row -->
+    <circle cx="64" cy="49" r="3.5" fill="#059669"/>
+    <text x="76" y="53" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#059669">EDITORIAL MORNING WIRE // TECH, CYBER &amp; AI</text>
+    <text x="698" y="53" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="0.8" fill="#6e7781">27 RSS SOURCES · v1.1.0</text>
+    
+  <line x1="58" y1="68" x2="698" y2="68" stroke="#afb8c1" stroke-width="2"/>
+  <line x1="58" y1="73" x2="698" y2="73" stroke="#059669" stroke-width="1"/>
+
+    <!-- Title & Subtitle -->
+        <text x="58" y="128" font-family="Georgia, 'Times New Roman', Times, serif" font-size="46" font-weight="700" letter-spacing="-0.8" fill="#1f2328">Tech &amp; Cyber Daily</text>
+        <text x="58" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#57606a">Ad-free daily tech, cybersecurity and AI magazine for PC and mobile.</text>
+    <text x="58" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#57606a">Threat alerts, TL;DR summaries, tap-to-define glossary and podcast mode.</text>
+
+    <!-- Metadata pills -->
+    <rect x="58" y="250" width="67" height="26" rx="5" fill="#059669" fill-opacity="0.09" stroke="#059669" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="91.5" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.4" fill="#059669">v1.1.0</text>
+  <rect x="135" y="250" width="96" height="26" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="183.0" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#24292f">27 OUTLETS</text>
+  <rect x="241" y="250" width="103" height="26" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="292.5" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#24292f">4 PLATFORMS</text>
+  <rect x="354" y="250" width="74" height="26" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="391.0" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#24292f">EN / FR</text>
+  <rect x="438" y="250" width="56" height="26" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="466.0" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#24292f">MIT</text>
+
+    <!-- Custom vector artwork (x: 748..1244, y: 24..296) -->
+    
+    <g>
+      <!-- Desktop / web magazine card -->
+      <rect x="756" y="34" width="380" height="252" rx="8" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1"/>
+      <!-- Editorial double rule masthead -->
+      <text x="778" y="62" font-family="Georgia, 'Times New Roman', Times, serif" font-size="20" font-weight="700" letter-spacing="1.2" fill="#1f2328">TECH &amp; CYBER</text>
+      <text x="1116" y="61" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#6e7781">EDITION // 27 RSS · EN / FR</text>
+      <line x1="778" y1="73" x2="1116" y2="73" stroke="#1f2328" stroke-width="2" stroke-opacity="0.85"/>
+      <line x1="778" y1="77" x2="1116" y2="77" stroke="#059669" stroke-width="1"/>
+
+      <!-- Category pills -->
+      <rect x="778" y="94" width="46" height="16" rx="2" fill="#059669" fill-opacity="0.18"/><text x="801.2" y="105" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="700" fill="#059669">CYBER</text><rect x="830.5" y="94" width="27" height="16" rx="2" fill="#0891b2" fill-opacity="0.18"/><text x="844.0" y="105" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="700" fill="#0891b2">AI</text><rect x="863.5" y="94" width="66" height="16" rx="2" fill="#f59e0b" fill-opacity="0.18"/><text x="896.5" y="105" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="700" fill="#f59e0b">HARDWARE</text><rect x="935.5" y="94" width="46" height="16" rx="2" fill="#818cf8" fill-opacity="0.18"/><text x="958.8" y="105" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="700" fill="#818cf8">CLOUD</text>
+
+      <!-- Lead story column -->
+      <rect x="778" y="122" width="194" height="68" rx="4" fill="#059669" fill-opacity="0.09" stroke="#059669" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="790" y="142" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" fill="#059669">THREAT LEVEL: GUARDED</text>
+      <rect x="790" y="152" width="150" height="8" rx="2" fill="#1f2328" fill-opacity="0.75"/>
+      <rect x="790" y="166" width="118" height="7" rx="2" fill="#57606a" fill-opacity="0.5"/>
+
+      <rect x="778" y="204" width="194" height="6" rx="2" fill="#24292f" fill-opacity="0.55"/>
+      <rect x="778" y="218" width="176" height="5" rx="2" fill="#57606a" fill-opacity="0.4"/>
+      <rect x="778" y="230" width="188" height="5" rx="2" fill="#57606a" fill-opacity="0.4"/>
+      <rect x="778" y="242" width="142" height="5" rx="2" fill="#57606a" fill-opacity="0.4"/>
+      <text x="778" y="268" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#0891b2">AD-FREE READER · TTS · QUIZ</text>
+
+      <!-- Side wire column -->
+      <line x1="986" y1="122" x2="986" y2="268" stroke="#d0d7de" stroke-width="1"/>
+      <text x="1000" y="133" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="600" fill="#6e7781">MORNING WIRE</text>
+      <rect x="1000" y="144" width="112" height="6" rx="2" fill="#24292f" fill-opacity="0.65"/>
+      <rect x="1000" y="155" width="88" height="4" rx="2" fill="#57606a" fill-opacity="0.4"/>
+      <line x1="1000" y1="170" x2="1114" y2="170" stroke="#d0d7de" stroke-width="1"/>
+      <rect x="1000" y="182" width="106" height="6" rx="2" fill="#24292f" fill-opacity="0.65"/>
+      <rect x="1000" y="193" width="96" height="4" rx="2" fill="#57606a" fill-opacity="0.4"/>
+      <line x1="1000" y1="208" x2="1114" y2="208" stroke="#d0d7de" stroke-width="1"/>
+      <rect x="1000" y="220" width="110" height="6" rx="2" fill="#24292f" fill-opacity="0.65"/>
+      <rect x="1000" y="231" width="76" height="4" rx="2" fill="#57606a" fill-opacity="0.4"/>
+      <rect x="1000" y="250" width="66" height="18" rx="3" fill="#059669" fill-opacity="0.2" stroke="#059669" stroke-width="0.8"/>
+      <text x="1033" y="262" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="600" fill="#059669">TL;DR</text>
+
+      <!-- Overlapping mobile companion card -->
+      <rect x="1152" y="76" width="88" height="174" rx="14" fill="#ffffff" stroke="#afb8c1" stroke-width="1.5"/>
+      <rect x="1182" y="85" width="28" height="4" rx="2" fill="#afb8c1"/>
+      <line x1="1164" y1="104" x2="1228" y2="104" stroke="#059669" stroke-width="1.5"/>
+      <rect x="1164" y="114" width="64" height="36" rx="3" fill="#059669" fill-opacity="0.2"/>
+      <rect x="1164" y="158" width="58" height="5" rx="1" fill="#1f2328" fill-opacity="0.7"/>
+      <rect x="1164" y="168" width="46" height="4" rx="1" fill="#57606a" fill-opacity="0.5"/>
+      <line x1="1164" y1="182" x2="1228" y2="182" stroke="#d0d7de" stroke-width="1"/>
+      <rect x="1164" y="191" width="60" height="5" rx="1" fill="#1f2328" fill-opacity="0.6"/>
+      <rect x="1164" y="201" width="42" height="4" rx="1" fill="#57606a" fill-opacity="0.5"/>
+      <text x="1196" y="236" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.5" fill="#6e7781">APK / IPA</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="14" fill="none" stroke="#d0d7de" stroke-width="1"/>
+</svg>

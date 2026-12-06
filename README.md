@@ -1,102 +1,115 @@
-# Tech & Cyber Daily
+<div align="center">
 
-A daily tech, cybersecurity and AI magazine for PC and Android. I got tired of hopping across fifteen ad-filled sites with cookie banners just to read three stories that actually matter — so I built my own.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/banner-light.svg">
+  <img alt="Tech & Cyber Daily — Ad-free daily tech, cybersecurity and AI magazine" src="docs/assets/banner-dark.svg" width="100%">
+</picture>
 
-The app pulls articles from **27 outlets** (French and English), drops anything that isn't tech, strips the ads, translates non-English stories into your chosen language (EN/FR picker in Settings), and lays it out like a magazine. Articles open **inside the app** — no redirect to a slow website. No account, no ads, no tracking.
+<br/>
 
-![Tech & Cyber Daily, dark theme](docs/screenshot.png)
+[![Release](https://img.shields.io/github/v/release/wk0t/Tech-Daily?style=flat-square&labelColor=0d1117&color=10b981)](https://github.com/wk0t/Tech-Daily/releases/latest)
+[![Platforms](https://img.shields.io/badge/platforms-Win%20%C2%B7%20Android%20%C2%B7%20Linux%20%C2%B7%20iOS-0d1117?style=flat-square&labelColor=0d1117&color=06b6d4)](#install)
+[![Sources](https://img.shields.io/badge/RSS%20outlets-27-0d1117?style=flat-square&labelColor=0d1117&color=38bdf8)](#how-it-works)
+[![Languages](https://img.shields.io/badge/UI-EN%20%2F%20FR-0d1117?style=flat-square&labelColor=0d1117&color=f59e0b)](#features)
+[![License: MIT](https://img.shields.io/badge/license-MIT-0d1117?style=flat-square&labelColor=0d1117&color=22c55e)](LICENSE)
 
-Light theme: [docs/screenshot-light.png](docs/screenshot-light.png). Screenshots use sample articles.
+<p>
+  <a href="#preview">Preview</a> &nbsp;&middot;&nbsp;
+  <a href="#features">Features</a> &nbsp;&middot;&nbsp;
+  <a href="#install">Install</a> &nbsp;&middot;&nbsp;
+  <a href="#build-it-yourself">Build</a> &nbsp;&middot;&nbsp;
+  <a href="#how-it-works">How It Works</a> &nbsp;&middot;&nbsp;
+  <a href="#repo-layout">Layout</a> &nbsp;&middot;&nbsp;
+  <a href="#license">License</a>
+</p>
+
+</div>
+
+---
+
+A daily **tech, cybersecurity, and AI magazine** for PC and mobile — built to replace hopping across fifteen ad-filled sites and cookie banners just to read the stories that actually matter.
+
+The app pulls articles from **27 outlets** (French and English), aggressively filters out non-tech noise (deals, politics), strips ads, translates non-English stories into your chosen language (`EN` / `FR`), and opens every article **right inside the app**. **No account, no ads, no tracking.**
+
+## Preview
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/screenshot-light.png">
+  <img alt="Tech & Cyber Daily editorial reader preview" src="docs/screenshot.png" width="100%">
+</picture>
+
+<details>
+<summary><strong>Compare Dark &amp; Light themes side by side</strong></summary>
+
+<br/>
+
+| Dark Theme | Light Theme |
+| :---: | :---: |
+| ![Tech & Cyber Daily dark theme](docs/screenshot.png) | ![Tech & Cyber Daily light theme](docs/screenshot-light.png) |
+
+</details>
+
+<sub>Screenshots use sample articles.</sub>
 
 ## Features
 
-The core is the magazine of the day: the last 24 hours of news, sorted, cleaned, translated, with a cover image and the full text readable right away. Filtering is aggressive — if a story is about Amazon deals or politics, it's out.
-
-Around that, the reading comforts:
-
-- search by keyword, topic or source;
-- **tracked topics**: mark "ransomware" or "Apple" and matching stories float to the top, highlighted;
-- **saved stories** readable offline, read stories dimmed, estimated reading time;
-- a one-line **summary (TL;DR)** at the top of each article;
-- a **tap-to-define glossary**: tap a technical term, get a plain-English definition;
-- **podcast mode** (hands-free chained voice reading) and read-aloud for a single article;
-- light/dark theme, 7-day archives, sharing.
-
-Since it's cyber-oriented, there's extra seasoning: a **threat alert** that surfaces critical stories (zero-days, ransomware, exploited flaws), a **threat level for the day**, a small **security quiz** and the tip of the day.
-
-The app checks for its own updates and shows a banner when a new version is out — it never downloads anything on its own.
+| Area | Highlights |
+| :--- | :--- |
+| **Daily Edition** | Last 24 hours of tech, cyber &amp; AI news — sorted, aggressively filtered, cleaned, translated, with cover images and full in-app text |
+| **Cybersecurity Focus** | **Threat alert** banner for critical stories (zero-days, ransomware, actively exploited flaws), daily **threat level**, security quiz, and tip of the day |
+| **Reading Comfort** | Search by keyword/topic/source, **tracked topics** (e.g. `ransomware`, `Apple`) floated &amp; highlighted, offline saved stories, read items dimmed, reading time |
+| **Quick Comprehension** | One-line **TL;DR summary** at the top of each article and **tap-to-define glossary** for technical terms |
+| **Audio &amp; Modes** | **Podcast mode** (hands-free chained voice reading), single-article read-aloud, light/dark themes, 7-day archives, sharing |
+| **Bilingual &amp; Updates** | `EN` / `FR` language picker in Settings; passive update banner comparing against `version.json` / latest GitHub release *(never downloads automatically)* |
 
 ## Install
 
-### Windows
+All release binaries are on the [**latest release**](https://github.com/wk0t/Tech-Daily/releases/latest) page:
 
-Grab **[`TechCyberDaily.exe`](../../releases/latest)**, double-click it, and today's magazine opens in your browser. Optional: `powershell -File pc\TechCyberDaily.ps1 -Lang fr` to generate the French edition directly. On first run Windows will complain via SmartScreen (normal, the exe isn't signed) → *More info* → *Run anyway*.
+| Platform | File | Notes |
+| :--- | :--- | :--- |
+| **Windows** | `TechCyberDaily.exe` | Opens today's magazine in your browser. Optional FR edition: `powershell -File pc\TechCyberDaily.ps1 -Lang fr`. Unsigned (SmartScreen &rarr; *More info* &rarr; *Run anyway*). Morning autostart: `pc/enable-autostart.ps1` (`pc/disable-autostart.ps1` to remove). |
+| **Android** | `TechCyberDaily.apk` | Android 7.0+. Allow installs from unknown sources (Play Protect warns on sideloaded APKs &rarr; *Install anyway*). |
+| **Linux** | `TechCyberDaily-x86_64.AppImage` | `chmod +x TechCyberDaily-x86_64.AppImage && ./TechCyberDaily-x86_64.AppImage` (requires `python3`). |
+| **iPhone (iOS)** | `TechCyberDaily-unsigned.ipa` | **Unsigned** `.ipa`. Re-sign with your Apple ID via [AltStore](https://altstore.io) or Sideloadly (EU DMA sideloading; free Apple ID requires re-signing every 7 days, developer account lasts 1 year). |
 
-To have it open by itself every morning, run `pc/enable-autostart.ps1` (right-click → Run with PowerShell). `pc/disable-autostart.ps1` removes the scheduled task.
+## Build It Yourself
 
-### Android
+| Target | Command / Workflow | Requirements |
+| :--- | :--- | :--- |
+| **Windows (`.exe`)** | `pc\build_exe.ps1` | Nothing extra — uses Windows' built-in C# compiler |
+| **Android (`.apk`)** | `android\build_apk.ps1` | JDK 17 + Android SDK `build-tools 34` (`aapt` + `d8` + `apksigner`, **no Gradle**) |
+| **Linux (`.AppImage`)** | `linux/build_appimage.sh` or `.github/workflows/build-linux.yml` | Runs automatically on `v*` tags or manual *workflow_dispatch* |
+| **iOS (`.ipa`)** | `cd ios && xcodegen generate` or `.github/workflows/build-ios.yml` | macOS + Xcode 16 + XcodeGen (runs on `v*` tags or *workflow_dispatch*) |
 
-Download **[`TechCyberDaily.apk`](../../releases/latest)** on the phone, open it, and allow installs from unknown sources when Android asks. Play Protect will warn (normal, the app isn't on the Play Store) → *Install anyway*. Requires Android 7.0+.
+> [!NOTE]
+> The Android signing key (`techcyber.jks`) is deliberately excluded from the repository — `android\build_apk.ps1` generates one on first build.
 
-### Linux
+## How It Works
 
-Take the **`.AppImage`** from the [latest release](../../releases/latest), make it executable and run it:
-
-```bash
-chmod +x TechCyberDaily-x86_64.AppImage
-./TechCyberDaily-x86_64.AppImage
+```mermaid
+flowchart LR
+    RSS["27 Public RSS Feeds\n(EN & FR)"] -->|Direct fetch| ENG["PC: PowerShell Engine\nAndroid: Java Bridge"]
+    ENG -->|Strip ads & noise| EXT["Full Article Extractor"]
+    EXT -->|Optional EN/FR| TR["Google Translate\n(public free endpoint)"]
+    TR --> UI["Shared Editorial Web UI\n(local device only)"]
 ```
 
-The magazine opens in the browser. You only need `python3`, which ships with most distros.
+Nothing goes through an intermediary server, and **nothing is stored anywhere except on your device**.
 
-### iPhone
+## Repo Layout
 
-The `.ipa` in the release is **unsigned**. To install it, re-sign it with your own Apple ID through a sideloading tool — allowed in the EU under the DMA:
-
-1. install [AltStore](https://altstore.io) (or Sideloadly) on your computer;
-2. plug in the iPhone, open AltStore, sign in with your Apple ID (a free account is enough);
-3. install `TechCyberDaily-unsigned.ipa` → AltStore re-signs it and installs it on the phone.
-
-With a free Apple ID you have to re-install every 7 days. A developer account ($99/year) lasts a year.
-
-## Build it yourself
-
-**PC** — nothing to install, the C# compiler ships with Windows:
-
-```powershell
-pc\build_exe.ps1
+```text
+pc/            Windows PowerShell engine, autostart scripts, and .exe packager
+android/       WebView + native Java bridge (CORS bypass, encoding handling) + .apk builder
+linux/         AppImage build recipe
+ios/           Swift WKWebView recipe + XcodeGen configuration
+docs/          Screenshots and README visual assets
+version.json   Published version metadata used by the in-app update check
 ```
-
-**Android** — you need a JDK 17 and the Android SDK (build-tools 34). No Gradle: the build is done by hand with `aapt` + `d8` + `apksigner`:
-
-```powershell
-android\build_apk.ps1
-```
-
-The signing key (`techcyber.jks`) is deliberately not in the repo — the script generates one on first build.
-
-**Linux and iOS** build on Linux and macOS. Since I don't have either at hand, the repo ships two **GitHub Actions** recipes that build them for free on GitHub's servers (Actions tab → *Run workflow*, or automatically when a `v*` tag is pushed). Locally it would be `linux/build_appimage.sh` on Linux and `cd ios && xcodegen generate` on a Mac.
-
-## How it works
-
-Stories are fetched **directly** from the outlets' public RSS feeds, no intermediary server. On PC it's PowerShell; on Android a native Java bridge works around the browser's CORS restrictions and handles character encodings by hand. Each article's full text is extracted from its original page, stripped of ads, and shown in the built-in reader. Translation uses Google Translate's public free endpoint.
-
-Nothing is stored anywhere but on your device.
-
-## Repo layout
-
-```
-pc/           PC version: a PowerShell script (the engine) + the .exe build
-android/      Android version: a WebView + a native Java bridge, built into an .apk
-linux/        AppImage recipe
-ios/          iOS recipe (Swift WebView)
-version.json  published version, used for the in-app update check
-```
-
-## Note
-
-Personal project, provided as-is. Articles remain the property of their outlets — every story keeps a link to its source. The app only aggregates and formats public feeds for private use.
 
 ## License
 
-[MIT](LICENSE) — do whatever you want with it.
+[MIT](LICENSE) — personal project provided as-is. Articles remain the property of their respective outlets, and every story keeps a direct link to its original source.
